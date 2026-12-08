@@ -1,0 +1,7 @@
+{
+  "name": "unslop-anywhere",
+  "description": "Removes the machine-made look from UI, documents, PDFs, slides, charts and text. Adapted from unslop by Damir Sokolovsky",
+  "author": { "name": "ximmo77", "url": "https://github.com/ximmo77" },
+  "homepage": "https://github.com/ximmo77/unslop-anywhere",
+  "license": "CC-BY-4.0"
+}

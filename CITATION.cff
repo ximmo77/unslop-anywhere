@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use or adapt unslop-anywhere, please credit both this adaptation and the original unslop."
+title: "unslop-anywhere"
+type: software
+authors:
+  - name: "ximmo77"
+repository-code: "https://github.com/ximmo77/unslop-anywhere"
+license: CC-BY-4.0
+abstract: "An agent skill that removes the machine-made look from interfaces, documents, slides, charts and text. Adapted from unslop by Damir Sokolovsky."
+keywords:
+  - design
+  - writing
+  - claude
+  - skill
+  - unslop
+references:
+  - type: software
+    title: "unslop"
+    authors:
+      - given-names: Damir
+        family-names: Sokolovsky
+        alias: heydamir
+        website: "https://heydamir.design"
+    repository-code: "https://github.com/heydamir/unslop"
+    url: "https://heydamir.design/unslop"
+    license: CC-BY-4.0

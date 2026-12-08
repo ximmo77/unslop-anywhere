@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unslop anywhere"
+  short_description: "Remove the machine-made look from UI, documents, slides, charts and text"
+  default_prompt: "Use $unslop-anywhere on this so it stops looking and reading AI-generated."

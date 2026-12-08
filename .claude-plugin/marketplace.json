@@ -1,0 +1,12 @@
+{
+  "name": "ximmo77",
+  "description": "unslop-anywhere, adapted from unslop by Damir Sokolovsky",
+  "owner": { "name": "ximmo77" },
+  "plugins": [
+    {
+      "name": "unslop-anywhere",
+      "source": "./",
+      "description": "Removes the machine-made look from UI, documents, PDFs, slides, charts and text"
+    }
+  ]
+}
